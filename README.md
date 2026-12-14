@@ -1,0 +1,212 @@
+# MLauncher
+
+A fast popup launcher for Windows. Press a hotkey anywhere, and your folders, apps, files, commands and scripts
+appear in a small menu that you arrange the way you want. Type to search them, browse folders without opening
+Explorer, and preview files (3D models, code, images, PDFs) right from the popup.
+
+<p align="center">
+  <img src="docs/screenshots/launcher.png" width="621" alt="The MLauncher popup: folders, apps, web links and system tools as tiles, grouped in sections">
+</p>
+
+**[Download the latest release](https://github.com/michaelhavart/MLauncher-Releases/releases/latest)**
+
+This repository hosts MLauncher's releases and documentation. Questions, bugs and ideas are welcome in
+[Issues](https://github.com/michaelhavart/MLauncher-Releases/issues).
+
+## Contents
+
+- [Install](#install)
+- [Getting started](#getting-started)
+- [Features](#features)
+- [Keyboard](#keyboard)
+- [The standalone previewer (MLPreview)](#the-standalone-previewer-mlpreview)
+- [Settings and files](#settings-and-files)
+- [Updating and uninstalling](#updating-and-uninstalling)
+
+## Install
+
+1. Install the **.NET 10 Desktop Runtime** (x64) if you don't have it:
+   [download it from Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0), or run
+   `winget install Microsoft.DotNet.DesktopRuntime.10`.
+2. Download `MLauncher.exe` from the [latest release](https://github.com/michaelhavart/MLauncher-Releases/releases/latest)
+   and put it in a folder of your choice (for example `%LOCALAPPDATA%\Programs\MLauncher`).
+3. Run it. MLauncher has no installer: it's a single exe that runs in the tray.
+
+Requirements: Windows 10 (version 2004 or later) or Windows 11, 64-bit. The Mica and Acrylic backdrops need
+Windows 11.
+
+> **Windows SmartScreen** may warn about an unrecognized app the first time you run it, because the exe isn't
+> code-signed. Choose **More info › Run anyway** if you trust the download.
+
+## Getting started
+
+- Press **Ctrl+Alt+Space** anywhere to open the launcher. The hotkey can be changed in Options › Launcher.
+- **Middle-click** empty space in File Explorer or in an Open/Save dialog, and you get a popup made for that
+  window: picking a folder opens it right there.
+- Click the tray icon, or run `MLauncher.exe` again, to open **Options**. Turn on *Start with Windows* in
+  Options › General to have it ready after each sign-in.
+- The first launcher is a starting point. Right-click anything in it to change it, hold a tile down to rearrange
+  the tiles, or open Options › Customize for the full menu editor.
+
+## Features
+
+### A launcher you arrange
+
+Your items show as tiles or as a list, in sections, side by side in columns. Folders, apps, files, links,
+commands, scripts and Windows Settings pages can all go in, nested in submenus as deep as you like.
+
+<p align="center">
+  <img src="docs/screenshots/browse.png" width="1034" alt="A browsable Projects folder opened three levels deep, with folder sizes">
+</p>
+
+- **Browsable folders** open as menus of their contents, level after level, with sizes and dates. A click opens
+  a folder's contents; a double-click opens the folder itself (Options › Launcher › *Open folders with*).
+- **Tiles or lists**: any menu, submenu or folder can show as a grid of tiles or as a list, with its own tile
+  size, alignment and number of columns. Submenus open beside the grid or in its place.
+- **Sections and columns**: group tiles under headers, give sections a background, and start new columns.
+- **Dynamic lists** build their items each time they open: History, the folders open in Explorer, or a
+  short *list script* of your own (for example "the 12 newest PNGs in my projects").
+- **Right-click** a file or folder for the Windows context menu (Open with, Send to, Properties…), plus
+  MLauncher's own items: Open containing folder, Copy path, Edit, Remove.
+
+### Edit it in place
+
+Hold a tile down, or click the pencil, and the launcher goes into edit mode. Drag tiles to move or swap them,
+drag several at once, drop them into submenus or out of the launcher to remove them. A toolbar adds new items,
+sections and column breaks, and has undo and redo.
+
+<p align="center">
+  <img src="docs/screenshots/edit-mode.png" width="700" alt="Edit mode: the toolbar on the left, two tiles picked, grips on the sections">
+</p>
+
+### Search everything
+
+Start typing and MLauncher searches your menus *and* the contents of your browsable folders, several levels deep.
+Add whole drives or folders in Options › Launcher › *Indexed locations* to find any file in them as you type.
+
+<p align="center">
+  <img src="docs/screenshots/search.png" width="536" alt="Search results for 'png', sorted by date and grouped by week, with image sizes and folders">
+</p>
+
+- Several words match in any order, each in a name or in a submenu above it: `work maya` finds *Maya* inside
+  your *Work* menu.
+- Sort by name, best match, size, date or type, and group results by day, week, month or year.
+- **Tab** on a folder, submenu or dynamic list searches inside it; **Backspace** in an empty box goes back.
+- Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
+- Installed apps show at the top when their name matches, and can be dragged into the launcher.
+
+### Preview files
+
+Press **Ctrl+Space** on a file, while browsing or in search results, to preview it next to the popup.
+The arrow keys go through the next files, **F11** shows the preview full screen, and the pin keeps it open in a
+window of its own.
+
+<p align="center">
+  <img src="docs/screenshots/preview-3d.png" width="1000" alt="A 3D model previewed next to the search results: an outliner of its objects and a list of its materials">
+</p>
+
+- **3D models**: OBJ, FBX, glTF/GLB, STL, PLY and OFF. Turn, zoom and pan; show or hide objects and materials;
+  give materials colors; look along an axis; show a grid with real-world distances; draw the wireframe.
+- **Text and code** with syntax highlighting, find, word wrap and line numbers. The pencil makes a file
+  editable right in the preview.
+- **Markdown**, as source or rendered.
+- **Images**, including TGA, DDS, WebP, HEIC and AVIF: zoom, pan, and view the R, G, B and alpha channels.
+- **PDF documents**, page by page, with text you can select and copy.
+- **Apps and shortcuts**: name, target, version and publisher.
+
+<p align="center">
+  <img src="docs/screenshots/preview-code.png" width="1000" alt="A C# file previewed with syntax highlighting and line numbers">
+</p>
+
+MLauncher can also show 3D models, images and text in **File Explorer's preview pane** (Alt+P), with the same
+tools: turn it on in Options › Previewer.
+
+### Works with the apps you use
+
+- **File Explorer**: folder items open in the current Explorer tab. Commands can use the current folder and
+  selection (`{currentFolder}`, `{selection}`…). Right-click any file or folder in Explorer › *Add to
+  MLauncher…* to add it to a menu.
+- **Open/Save dialogs**: pick a folder and the dialog jumps there, keeping the file name you typed.
+- **[File Pilot](https://filepilot.tech)**: folders open in File Pilot's window.
+- **Windows Settings**: a menu of Settings pages.
+
+Each of these has its own menu, edited in Options › Customize.
+
+### Make it yours
+
+<p align="center">
+  <img src="docs/screenshots/light-theme.png" width="678" alt="The light theme, with a dynamic list of the latest renders opened as tiles">
+</p>
+
+Light and dark themes, accent color, font and size, corner radius, spacing, tile and section backgrounds,
+animations, and a Mica or Acrylic backdrop on Windows 11. Changes apply as you make them.
+
+<p align="center">
+  <img src="docs/screenshots/options-appearance.png" width="1000" alt="The Appearance page of the Options window">
+</p>
+
+The **menu editor** (Options › Customize) has drag-and-drop, multi-selection, undo and redo, and a property panel
+for each item. Drop files and folders from Explorer onto it to add them. You can also import and export menus,
+import your Listary favorites, or turn the Windows 10 Start menu's pinned apps into a menu.
+
+<p align="center">
+  <img src="docs/screenshots/menu-editor.png" width="1000" alt="The menu editor, with a dynamic list selected and its list script shown">
+</p>
+
+## Keyboard
+
+| Key | In the popup |
+| --- | --- |
+| **Ctrl+Alt+Space** | Open the launcher (changeable) |
+| **↑ ↓ ← →** | Move; **→** opens a submenu, **←** goes back |
+| **Enter** | Open the selected item |
+| **Shift+Enter** | Alternate action: a folder in a new window, an app as administrator |
+| **Ctrl+click** | Open an item and keep the popup open |
+| *Typing* | Search |
+| **Tab** | Search inside the selected folder, submenu or list |
+| **Ctrl+Space** | Preview the selected file |
+| **F2** | Edit the selected item |
+| **Alt+Enter** | Show the selected item's options next to the popup |
+| **Menu key** | Context menu |
+| **Esc** | Go back, or close |
+
+In edit mode: **Ctrl+Z / Ctrl+Y** undo and redo, **Ctrl+A** picks every tile, **Delete** removes the picked
+tiles, **Enter** or **Esc** ends editing.
+
+## The standalone previewer (MLPreview)
+
+`MLPreview.exe` is MLauncher's previewer on its own, for people who want the previews without the launcher,
+and for other apps and scripts. It's optional: `MLauncher.exe` already includes everything it does.
+
+- Run `MLPreview.exe` alone to open its setup window: try a file, turn on File Explorer's preview pane, and see
+  how other apps can use it.
+- `MLPreview.exe <file>` previews a file in a window.
+- `MLPreview.exe --register-pane` / `--unregister-pane` turn File Explorer's preview pane on or off for the
+  current user.
+
+It needs the same .NET 10 Desktop Runtime, runs in the background only while it's being used, and keeps its
+settings in `%APPDATA%\MLPreview`.
+
+## Settings and files
+
+- Everything is stored in `%APPDATA%\MLauncher\config.json`. The file can be edited by hand and is reloaded
+  when it changes; tray icon › *Open config folder* opens it.
+- Back up or share menus with Options › Customize › Export (`.mlauncher-menus.json` files).
+- `MLauncher.exe --config-dir <folder>` runs it with its config in another folder, for a portable setup.
+- A log of each popup and what it found is in `%APPDATA%\MLauncher\mlauncher.log`.
+
+## Updating and uninstalling
+
+**To update**, quit MLauncher (tray icon › *Quit MLauncher*), replace `MLauncher.exe` with the new one, and
+start it again. Your settings and menus stay.
+
+**To uninstall**:
+
+1. In Options, turn off *Start with Windows* (General), *Add to MLauncher in Explorer* (Integrations) and File Explorer's preview pane (Previewer), so their entries are removed.
+2. Quit MLauncher from its tray icon.
+3. Delete `MLauncher.exe` and, to remove your settings too, the `%APPDATA%\MLauncher` folder.
+
+## License and credits
+
+MLauncher is free to download and use. It is built on open-source libraries listed in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
