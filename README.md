@@ -8,10 +8,10 @@ Explorer, and preview files (3D models, code, images, PDFs) right from the popup
   <img src="docs/screenshots/launcher.png" width="621" alt="The MLauncher popup: folders, apps, web links and system tools as tiles, grouped in sections">
 </p>
 
-**[Download the latest release](https://github.com/michaelhavart/MLauncher-Releases/releases/latest)**
+**[Download the latest release](https://github.com/michaelhavart/MLauncher-App/releases/latest)**
 
 This repository hosts MLauncher's releases and documentation. Questions, bugs and ideas are welcome in
-[Issues](https://github.com/michaelhavart/MLauncher-Releases/issues).
+[Issues](https://github.com/michaelhavart/MLauncher-App/issues).
 
 ## Contents
 
@@ -28,7 +28,7 @@ This repository hosts MLauncher's releases and documentation. Questions, bugs an
 1. Install the **.NET 10 Desktop Runtime** (x64) if you don't have it:
    [download it from Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0), or run
    `winget install Microsoft.DotNet.DesktopRuntime.10`.
-2. Download `MLauncher.exe` from the [latest release](https://github.com/michaelhavart/MLauncher-Releases/releases/latest)
+2. Download `MLauncher.exe` from the [latest release](https://github.com/michaelhavart/MLauncher-App/releases/latest)
    and put it in a folder of your choice (for example `%LOCALAPPDATA%\Programs\MLauncher`).
 3. Run it. MLauncher has no installer: it's a single exe that runs in the tray.
 
@@ -197,8 +197,10 @@ settings in `%APPDATA%\MLPreview`.
 
 ## Updating and uninstalling
 
-**To update**, quit MLauncher (tray icon › *Quit MLauncher*), replace `MLauncher.exe` with the new one, and
-start it again. Your settings and menus stay.
+**To update**, right-click the tray icon › *Check for updates…* (or Options › About › *Check for updates*). When a
+new version is out, it shows what's new; *Update now* downloads it, checks it, replaces `MLauncher.exe` and restarts
+MLauncher. Your settings and menus stay. (Versions before 1.11.0 don't have this: quit MLauncher from its tray icon,
+replace `MLauncher.exe` with the new one, and start it again.)
 
 **To uninstall**:
 
