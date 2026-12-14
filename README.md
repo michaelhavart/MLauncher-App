@@ -91,7 +91,7 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
 - Several words match in any order, each in a name or in a submenu above it: `work maya` finds *Maya* inside
   your *Work* menu.
 - Sort by name, best match, size, date or type, and group results by day, week, month or year.
-- **Tab** on a folder, submenu or dynamic list searches inside it; **Backspace** in an empty box goes back.
+- **Tab** on a folder, submenu or dynamic list searches inside it, and on a file opens the folder it's in; **Backspace** in an empty box goes back.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
 
@@ -163,7 +163,7 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **Shift+Enter** | Alternate action: a folder in a new window, an app as administrator |
 | **Ctrl+click** | Open an item and keep the popup open |
 | *Typing* | Search |
-| **Tab** | Search inside the selected folder, submenu or list |
+| **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
 | **Ctrl+Space** | Preview the selected file |
 | **F2** | Edit the selected item |
 | **Alt+Enter** | Show the selected item's options next to the popup |
