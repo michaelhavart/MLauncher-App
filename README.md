@@ -202,7 +202,19 @@ new version is out, it shows what's new; *Update now* downloads it, checks it, r
 MLauncher. Your settings and menus stay. (Versions before 1.11.0 don't have this: quit MLauncher from its tray icon,
 replace `MLauncher.exe` with the new one, and start it again.)
 
-**To uninstall**:
+From 1.12.0, MLauncher also checks by itself, once a day (Options › General › *Check for updates automatically*, on
+by default). When a new version is out, a notification says so once, the tray menu shows *Update to MLauncher …*,
+and Options › About shows a dot and an *Update…* button. Nothing is downloaded until you choose to update. Only
+MLauncher's name and version are sent to GitHub.
+
+MLPreview has the same, in its setup window (*Updates*): a new version shows at the top of the window.
+
+**To uninstall** (1.12.0 and later): Options › About › *Uninstall…*. It removes MLauncher from Windows (starting
+with Windows, the *Add to MLauncher* entry in Explorer, its file types and preview pane), then quits and deletes its
+files. You choose whether to keep your menus and settings, and whether to delete `MLauncher.exe`. MLPreview has its
+own *Uninstall…* in its setup window.
+
+With an earlier version:
 
 1. In Options, turn off *Start with Windows* (General), *Add to MLauncher in Explorer* (Integrations) and File Explorer's preview pane (Previewer), so their entries are removed.
 2. Quit MLauncher from its tray icon.
