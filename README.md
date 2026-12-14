@@ -91,6 +91,7 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
 - Several words match in any order, each in a name or in a submenu above it: `work maya` finds *Maya* inside
   your *Work* menu.
 - Sort by name, best match, size, date or type, and group results by day, week, month or year.
+- Show the results as a list or as tiles; drag the bottom-right corner or the right edge to make them wider or narrower.
 - **Tab** on a folder, submenu or dynamic list searches inside it, and on a file opens the folder it's in; **Backspace** in an empty box goes back.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
