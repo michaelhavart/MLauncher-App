@@ -181,7 +181,8 @@ and for other apps and scripts. It's optional: `MLauncher.exe` already includes 
 
 - Run `MLPreview.exe` alone to open its setup window: try a file, turn on File Explorer's preview pane, and see
   how other apps can use it.
-- `MLPreview.exe <file>` previews a file in a window.
+- `MLPreview.exe <file>` previews a file in a window. Each file opens in a window of its own, so you can keep
+  several open side by side; previewing a file that's already open brings its window to the front.
 - `MLPreview.exe --register-pane` / `--unregister-pane` turn File Explorer's preview pane on or off for the
   current user.
 
