@@ -64,6 +64,10 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 - **Tiles or lists**: any menu, submenu or folder can show as a grid of tiles or as a list, with its own tile
   size, alignment and number of columns. Submenus open beside the grid or in its place.
 - **Sections and columns**: group tiles under headers, give sections a background, and start new columns.
+- **Sort bar**: folders and dynamic lists can be sorted by name, date, size or type and grouped by date, each
+  popup keeping its own choice; drag a list's right edge to make it wider.
+- **Drag files out** of any list, tile or search result into another app: an image into Photoshop, a text file
+  into Notepad.
 - **Dynamic lists** build their items each time they open: History, the folders open in Explorer, or a
   short *list script* of your own (for example "the 12 newest PNGs in my projects").
 - **Right-click** a file or folder for the Windows context menu (Open with, Send to, Properties…), plus
