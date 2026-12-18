@@ -62,7 +62,8 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 - **Browsable folders** open as menus of their contents, level after level, with sizes and dates. A click opens
   a folder's contents; a double-click opens the folder itself (Options › Launcher › *Open folders with*).
 - **Tiles or lists**: any menu, submenu or folder can show as a grid of tiles or as a list, with its own tile
-  size, alignment and number of columns. Submenus open beside the grid or in its place.
+  size, alignment and number of columns. Submenus open beside the grid or in its place. A submenu without an
+  icon of its own shows the icons of its first four items, like Windows 11's app groups.
 - **Sections and columns**: group tiles under headers, give sections a background, and start new columns.
 - **Sort bar**: folders and dynamic lists can be sorted by name, date, size or type and grouped by date, each
   popup keeping its own choice; drag a list's right edge to make it wider.
@@ -76,8 +77,10 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 ### Edit it in place
 
 Hold a tile down, or click the pencil, and the launcher goes into edit mode. Drag tiles to move or swap them,
-drag several at once, drop them into submenus or out of the launcher to remove them. A toolbar adds new items,
-sections and column breaks, and has undo and redo.
+drag several at once, drop them into submenus or out of the launcher to remove them. Rest a tile on another and
+let go to make a menu of the two. Drag a section beside the launcher, or between two columns, for a new column.
+A toolbar adds new items and sections, and has undo and redo. In an item's options, type an app's name in its
+program or icon box to pick one of the installed apps, or a path to have it completed.
 
 <p align="center">
   <img src="docs/screenshots/edit-mode.png" width="700" alt="Edit mode: the toolbar on the left, two tiles picked, grips on the sections">
