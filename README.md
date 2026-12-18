@@ -69,6 +69,8 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
   popup keeping its own choice; drag a list's right edge to make it wider.
 - **Drag files out** of any list, tile or search result into another app: an image into Photoshop, a text file
   into Notepad.
+- **Copy, cut, paste and delete files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
+  the folder you're in, Delete to the Recycle Bin.
 - **Dynamic lists** build their items each time they open: History, the folders open in Explorer, or a
   short *list script* of your own (for example "the 12 newest PNGs in my projects").
 - **Right-click** a file or folder for the Windows context menu (Open with, Send to, Properties…), plus
@@ -118,7 +120,12 @@ window of its own.
 - **Text and code** with syntax highlighting, find, word wrap and line numbers. The pencil makes a file
   editable right in the preview.
 - **Markdown**, as source or rendered.
+- **Web pages** (`.html`), rendered or as source. Saved pages show with their files; nothing is loaded from the web.
 - **Images**, including TGA, DDS, WebP, HEIC and AVIF: zoom, pan, and view the R, G, B and alpha channels.
+- **Videos** in nearly every format (MP4, MOV, MKV, WebM, AVI, WMV, MXF, ProRes, DNxHD, HEVC, AV1…), played by
+  [mpv](https://mpv.io): step frame by frame, change the speed, loop a part, jump between chapters, pick subtitles
+  and audio tracks, and see the file's details. Without mpv, the common formats play with Edge's engine, and a
+  *Download mpv* button (also in Options › Previewer › Videos) installs it in a click (about 31 MB).
 - **PDF documents**, page by page, with text you can select and copy.
 - **Apps and shortcuts**: name, target, version and publisher.
 
@@ -126,7 +133,7 @@ window of its own.
   <img src="docs/screenshots/preview-code.png" width="1000" alt="A C# file previewed with syntax highlighting and line numbers">
 </p>
 
-MLauncher can also show 3D models, images and text in **File Explorer's preview pane** (Alt+P), with the same
+MLauncher can also show 3D models, images, videos and text in **File Explorer's preview pane** (Alt+P), with the same
 tools: turn it on in Options › Previewer.
 
 ### Works with the apps you use

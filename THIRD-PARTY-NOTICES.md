@@ -13,6 +13,16 @@ components. Each is used under its license, summarized here with a link to the f
 | [SharpGen.Runtime](https://github.com/SharpGenTools/SharpGenTools) | Graphics interop (MLauncher only) | MIT | Alexandre Mutel, Jeremy Koritzinsky, Amer Koleci |
 | [PDFium](https://pdfium.googlesource.com/pdfium/), as built by [pdfium-binaries](https://github.com/bblanchon/pdfium-binaries) | PDF preview and text | BSD-3-Clause (PDFium), Apache-2.0 (binaries) | The PDFium Authors; Benoît Blanchon |
 | [earcut](https://github.com/mapbox/earcut) (ported to C#) | Triangulating polygons of 3D models | ISC | Mapbox |
+| [WebView2 SDK](https://www.nuget.org/packages/Microsoft.Web.WebView2) | Web page and video preview (with Edge's WebView2 runtime, part of Windows) | BSD-3-Clause | Microsoft Corporation |
+| [SharpCompress](https://github.com/adamhathcock/sharpcompress) | Unpacking mpv when you download it | MIT | Adam Hathcock |
+
+## mpv (downloaded, not included)
+
+[mpv](https://mpv.io) is not part of MLauncher. When you choose *Download mpv*, MLauncher downloads `libmpv-2.dll`
+from a pinned release of [shinchiro/mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake), checks it
+against its SHA-256, and keeps it in `%LOCALAPPDATA%\MLauncher\mpv`. mpv is licensed under the GPLv2 or later
+(see [its copyright notes](https://github.com/mpv-player/mpv/blob/master/Copyright)); an mpv already installed
+(mpv.net) is used as it is.
 
 ## License texts
 
