@@ -63,14 +63,15 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
   a folder's contents; a double-click opens the folder itself (Options › Launcher › *Open folders with*).
 - **Tiles or lists**: any menu, submenu or folder can show as a grid of tiles or as a list, with its own tile
   size, alignment and number of columns. Submenus open beside the grid or in its place. A submenu without an
-  icon of its own shows the icons of its first four items, like Windows 11's app groups.
+  icon of its own shows the icons of its first four items, like Windows 11's app groups. Its corner shows an
+  arrow, how many items it holds, or nothing (Options › Appearance › *Mark on menu tiles*).
 - **Sections and columns**: group tiles under headers, give sections a background, and start new columns.
 - **Sort bar**: folders and dynamic lists can be sorted by name, date, size or type and grouped by date, each
   popup keeping its own choice; drag a list's right edge to make it wider.
 - **Drag files out** of any list, tile or search result into another app: an image into Photoshop, a text file
   into Notepad.
 - **Copy, cut, paste and delete files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
-  the folder you're in, Delete to the Recycle Bin.
+  the folder you're in, Delete to the Recycle Bin. **Ctrl+Shift+N** makes a new folder there.
 - **Dynamic lists** build their items each time they open: History, the folders open in Explorer, or a
   short *list script* of your own (for example "the 12 newest PNGs in my projects").
 - **Right-click** a file or folder for the Windows context menu (Open with, Send to, Properties…), plus
@@ -78,9 +79,10 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 
 ### Edit it in place
 
-Hold a tile down, or click the pencil, and the launcher goes into edit mode. Drag tiles to move or swap them,
-drag several at once, drop them into submenus or out of the launcher to remove them. Rest a tile on another and
+Hold a tile down, or click the pencil, and the launcher goes into edit mode. Drag tiles to move or swap them
+(hold **Ctrl** as you let go to copy them instead), drag several at once, drop them into submenus or out of the launcher to remove them. Rest a tile on another and
 let go to make a menu of the two. Drag a section beside the launcher, or between two columns, for a new column.
+Hold a tile down again, or press Enter or Esc, when you're done.
 A toolbar adds new items and sections, and has undo and redo. In an item's options, type an app's name in its
 program or icon box to pick one of the installed apps, or a path to have it completed.
 
@@ -99,8 +101,11 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
 
 - Several words match in any order, each in a name or in a submenu above it: `work maya` finds *Maya* inside
   your *Work* menu.
-- Sort by name, best match, size, date or type, and group results by day, week, month or year.
-- Show the results as a list or as tiles; drag the bottom-right corner or the right edge to make them wider or narrower.
+- Sort by name, best match, size, date or type (**Ctrl+O** for the next one, **Ctrl+Shift+O** to flip it), and
+  group results by day, week, month or year (**Ctrl+G** turns it on and off).
+- Show the results as a list or as tiles (**Ctrl+L**); drag the bottom-right corner or the right edge to make them wider or narrower.
+- The results stay until you open one (**Enter** or a double-click) or press **Esc**: a click only selects a
+  result, and clicking another window or the preview doesn't close them.
 - **Tab** on a folder, submenu or dynamic list searches inside it, and on a file opens the folder it's in; **Backspace** in an empty box goes back.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
@@ -117,7 +122,7 @@ window of its own.
 
 - **3D models**: OBJ, FBX, glTF/GLB, STL, PLY and OFF. Turn, zoom and pan; show or hide objects and materials;
   give materials colors; look along an axis; show a grid with real-world distances; draw the wireframe.
-- **Text and code** with syntax highlighting, find, word wrap and line numbers. The pencil makes a file
+- **Text and code** with syntax highlighting (Luau too), find, word wrap and line numbers. The pencil makes a file
   editable right in the preview.
 - **Markdown**, as source or rendered.
 - **Web pages** (`.html`), rendered or as source. Saved pages show with their files; nothing is loaded from the web.
@@ -141,6 +146,10 @@ tools: turn it on in Options › Previewer.
 - **File Explorer**: folder items open in the current Explorer tab. Commands can use the current folder and
   selection (`{currentFolder}`, `{selection}`…). Right-click any file or folder in Explorer › *Add to
   MLauncher…* to add it to a menu.
+- **Files from the internet**: Windows won't preview downloaded files in Explorer's preview pane. MLauncher shows
+  where the file came from and an *Unblock and preview* button that previews it right there, or unblocks every
+  file in the folder at once. Right-click files or folders in Explorer › *Unblock* does the same, after showing
+  you what it will unblock.
 - **Open/Save dialogs**: pick a folder and the dialog jumps there, keeping the file name you typed.
 - **[File Pilot](https://filepilot.tech)**: folders open in File Pilot's window.
 - **Windows Settings**: a menu of Settings pages.
@@ -180,6 +189,10 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | *Typing* | Search |
 | **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
 | **Ctrl+Space** | Preview the selected file |
+| **Ctrl+O** / **Ctrl+Shift+O** | Search results: the next sort / the other direction |
+| **Ctrl+G** | Search results: group by date, or not |
+| **Ctrl+L** | Search results: as a list or as tiles |
+| **Ctrl+Shift+N** | A new folder in the folder shown |
 | **F2** | Edit the selected item |
 | **Alt+Enter** | Show the selected item's options next to the popup |
 | **Menu key** | Context menu |
