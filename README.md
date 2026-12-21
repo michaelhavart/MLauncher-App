@@ -104,11 +104,15 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
 - Sort by name, best match, size, date or type (**Ctrl+O** for the next one, **Ctrl+Shift+O** to flip it), and
   group results by day, week, month or year (**Ctrl+G** turns it on and off).
 - Show the results as a list or as tiles (**Ctrl+L**); drag the bottom-right corner or the right edge to make them wider or narrower.
+  As tiles, a long file name keeps its size on up to two lines and is cut in the middle, so you see its start and
+  its end (`Desert_Outback_Grou…8K_AO.jpg`).
 - The results stay until you open one (**Enter** or a double-click) or press **Esc**: a click only selects a
   result, and clicking another window or the preview doesn't close them.
 - **Tab** on a folder, submenu or dynamic list searches inside it, and on a file opens the folder it's in; **Backspace** in an empty box goes back.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
+- Drag a file or folder from the results into another app; to add it to the launcher instead, hold it a moment
+  before dragging, or rest it on the launcher while dragging.
 
 ### Preview files
 
@@ -126,7 +130,9 @@ window of its own.
   editable right in the preview.
 - **Markdown**, as source or rendered.
 - **Web pages** (`.html`), rendered or as source. Saved pages show with their files; nothing is loaded from the web.
-- **Images**, including TGA, DDS, WebP, HEIC and AVIF: zoom, pan, and view the R, G, B and alpha channels.
+- **Images**, including TGA, DDS, WebP, HEIC and AVIF: zoom, pan, and view the R, G, B and alpha channels and the
+  luminance. **R**, **G**, **B**, **A** or **Y** shows that channel alone, **Alt** with it adds or removes it from
+  what's shown, and **C** goes back to the colors.
 - **Videos** in nearly every format (MP4, MOV, MKV, WebM, AVI, WMV, MXF, ProRes, DNxHD, HEVC, AV1…), played by
   [mpv](https://mpv.io): step frame by frame, change the speed, loop a part, jump between chapters, pick subtitles
   and audio tracks, and see the file's details. Without mpv, the common formats play with Edge's engine, and a
