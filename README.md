@@ -43,6 +43,8 @@ Windows 11.
 - Press **Ctrl+Alt+Space** anywhere to open the launcher. The hotkey can be changed in Options › Launcher.
 - **Middle-click** empty space in File Explorer or in an Open/Save dialog, and you get a popup made for that
   window: picking a folder opens it right there.
+- Or turn on *Type in Explorer to search* (Options › Integrations) and just start typing in an Explorer window:
+  MLauncher searches that folder, with what you typed. Backspace in the empty box or Esc closes it.
 - Click the tray icon, or run `MLauncher.exe` again, to open **Options**. Turn on *Start with Windows* in
   Options › General to have it ready after each sign-in.
 - The first launcher is a starting point. Right-click anything in it to change it, hold a tile down to rearrange
@@ -73,7 +75,8 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
   into Notepad.
 - **Copy, cut, paste, delete and rename files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
   the folder you're in, Delete to the Recycle Bin. **F2** lets you type a new name right where it shows (Enter or a
-  click elsewhere renames it, Esc doesn't). **Ctrl+Shift+N** makes a new folder there.
+  click elsewhere renames it, Esc doesn't). **Alt+C** copies the path as text. **Ctrl+Shift+N** makes a new folder there.
+  A short notice at the bottom of the popup says each one went through (*Copied report.pdf*, *Path copied*…).
 - **Several files at once**: **Ctrl+click** picks files and folders, **Shift+click** or **Shift+arrows** a range,
   **Shift** tapped alone adds or removes the selected one, **Ctrl+A** picks them all, and **Esc** lets them go.
   Ctrl+C, Ctrl+X, Delete (with a single confirmation) and F2 then work on all of them.
@@ -206,6 +209,7 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | *Typing* | Search |
 | **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
 | **Ctrl+Space** | Preview the selected file |
+| **Alt+C** | Copy the selected item's path |
 | **Ctrl+O** / **Ctrl+Shift+O** | Search results: the next sort / the other direction |
 | **Ctrl+G** | Search results: group by date, or not |
 | **Ctrl+L** | Search results: as a list or as tiles |
