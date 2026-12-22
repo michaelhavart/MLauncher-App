@@ -60,7 +60,8 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 </p>
 
 - **Browsable folders** open as menus of their contents, level after level, with sizes and dates. A click opens
-  a folder's contents; a double-click opens the folder itself (Options › Launcher › *Open folders with*).
+  a folder's contents; a double-click opens the folder itself. Files and folders listed, and search results,
+  are selected by a click and opened by a double-click; a clicked file stays marked (click it again to clear it).
 - **Tiles or lists**: any menu, submenu or folder can show as a grid of tiles or as a list, with its own tile
   size, alignment and number of columns. Submenus open beside the grid or in its place. A submenu without an
   icon of its own shows the icons of its first four items, like Windows 11's app groups. Its corner shows an
