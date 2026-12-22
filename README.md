@@ -70,8 +70,16 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
   popup keeping its own choice; drag a list's right edge to make it wider.
 - **Drag files out** of any list, tile or search result into another app: an image into Photoshop, a text file
   into Notepad.
-- **Copy, cut, paste and delete files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
-  the folder you're in, Delete to the Recycle Bin. **Ctrl+Shift+N** makes a new folder there.
+- **Copy, cut, paste, delete and rename files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
+  the folder you're in, Delete to the Recycle Bin. **F2** lets you type a new name right where it shows (Enter or a
+  click elsewhere renames it, Esc doesn't). **Ctrl+Shift+N** makes a new folder there.
+- **Several files at once**: **Ctrl+click** picks files and folders, **Shift+click** or **Shift+arrows** a range,
+  **Shift** tapped alone adds or removes the selected one, **Ctrl+A** picks them all, and **Esc** lets them go.
+  Ctrl+C, Ctrl+X, Delete (with a single confirmation) and F2 then work on all of them.
+- **Batch rename**: F2 with several picked opens a window with find and replace (or a regular expression), a
+  new-name pattern with `{name}`, `{parent}`, number counters (`{nnn:10+2}` gives 010, 012, 014…; also `-`, `*`
+  and `/`) and letter counters (`{A}`: A, B… Z, AA…), case and extension options. It shows old → new for each
+  one, and explains any problem, before you rename.
 - **Dynamic lists** build their items each time they open: History, the folders open in Explorer, or a
   short *list script* of your own (for example "the 12 newest PNGs in my projects").
 - **Right-click** a file or folder for the Windows context menu (Open with, Send to, Properties…), plus
@@ -191,7 +199,9 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **↑ ↓ ← →** | Move; **→** opens a submenu, **←** goes back |
 | **Enter** | Open the selected item |
 | **Shift+Enter** | Alternate action: a folder in a new window, an app as administrator |
-| **Ctrl+click** | Open an item and keep the popup open |
+| **Ctrl+click** | Open an item and keep the popup open; on files and folders, pick several |
+| **Shift+click** / **Shift+↑↓** | Pick a range of files and folders |
+| **Ctrl+A** | Pick all the files and folders listed |
 | *Typing* | Search |
 | **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
 | **Ctrl+Space** | Preview the selected file |
@@ -199,7 +209,7 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **Ctrl+G** | Search results: group by date, or not |
 | **Ctrl+L** | Search results: as a list or as tiles |
 | **Ctrl+Shift+N** | A new folder in the folder shown |
-| **F2** | Edit the selected item |
+| **F2** | Edit the selected item; rename a file or folder (several: batch rename) |
 | **Alt+Enter** | Show the selected item's options next to the popup |
 | **Menu key** | Context menu |
 | **Esc** | Go back, or close |
