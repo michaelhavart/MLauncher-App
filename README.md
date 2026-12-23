@@ -44,7 +44,7 @@ Windows 11.
 - **Middle-click** empty space in File Explorer or in an Open/Save dialog, and you get a popup made for that
   window: picking a folder opens it right there.
 - Or turn on *Type in Explorer to search* (Options › Integrations) and just start typing in an Explorer window:
-  MLauncher searches that folder, with what you typed. Backspace in the empty box or Esc closes it.
+  MLauncher searches that folder and everything below it, with what you typed. Backspace in the empty box or Esc closes it.
 - Click the tray icon, or run `MLauncher.exe` again, to open **Options**. Turn on *Start with Windows* in
   Options › General to have it ready after each sign-in.
 - The first launcher is a starting point. Right-click anything in it to change it, hold a tile down to rearrange
@@ -120,7 +120,8 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
   its end (`Desert_Outback_Grou…8K_AO.jpg`).
 - The results stay until you open one (**Enter** or a double-click) or press **Esc**: a click only selects a
   result, and clicking another window or the preview doesn't close them.
-- **Tab** on a folder, submenu or dynamic list searches inside it, and on a file opens the folder it's in; **Backspace** in an empty box goes back.
+- **Tab** on a folder, submenu or dynamic list searches inside it (a folder down to its last subfolder, results
+  showing as they're found), and on a file opens the folder it's in; **Backspace** in an empty box goes back.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
 - Drag a file or folder from the results into another app; to add it to the launcher instead, hold it a moment
