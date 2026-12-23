@@ -45,6 +45,7 @@ Windows 11.
   window: picking a folder opens it right there.
 - Or turn on *Type in Explorer to search* (Options › Integrations) and just start typing in an Explorer window:
   MLauncher searches that folder and everything below it, with what you typed. Backspace in the empty box or Esc closes it.
+  Or set *Where you type* to the Explorer popup: typing in MLauncher's popup for that window searches the folder too.
 - Click the tray icon, or run `MLauncher.exe` again, to open **Options**. Turn on *Start with Windows* in
   Options › General to have it ready after each sign-in.
 - The first launcher is a starting point. Right-click anything in it to change it, hold a tile down to rearrange
