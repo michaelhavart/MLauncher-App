@@ -75,8 +75,10 @@ commands, scripts and Windows Settings pages can all go in, nested in submenus a
 - **Drag files out** of any list, tile or search result into another app: an image into Photoshop, a text file
   into Notepad.
 - **Copy, cut, paste, delete and rename files** as in Explorer: Ctrl+C or Ctrl+X a file or a search result, Ctrl+V into
-  the folder you're in, Delete to the Recycle Bin. **F2** lets you type a new name right where it shows (Enter or a
-  click elsewhere renames it, Esc doesn't). **Alt+C** copies the path as text. **Ctrl+Shift+N** makes a new folder there.
+  the folder you're in, Delete to the Recycle Bin (it asks first; Options › Launcher › *Ask before deleting* can follow
+  Windows' setting instead). **F2** lets you type a new name right where it shows (Enter or a
+  click elsewhere renames it, Esc doesn't). **Alt+C** copies the path as text. **Ctrl+Shift+N** makes a new folder there, **Ctrl+N** a new text file.
+  **Ctrl+Z** and **Ctrl+Y** undo and redo the last of these, with the same undo as Explorer's.
   A short notice at the bottom of the popup says each one went through (*Copied report.pdf*, *Path copied*…).
 - **Several files at once**: **Ctrl+click** picks files and folders, **Shift+click** or **Shift+arrows** a range,
   **Shift** tapped alone adds or removes the selected one, **Ctrl+A** picks them all, and **Esc** lets them go.
@@ -216,6 +218,8 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **Ctrl+G** | Search results: group by date, or not |
 | **Ctrl+L** | Search results: as a list or as tiles |
 | **Ctrl+Shift+N** | A new folder in the folder shown |
+| **Ctrl+N** | A new text file in the folder shown |
+| **Ctrl+Z** / **Ctrl+Y** | Undo / redo the last file operation (as in Explorer) |
 | **F2** | Edit the selected item; rename a file or folder (several: batch rename) |
 | **Alt+Enter** | Show the selected item's options next to the popup |
 | **Menu key** | Context menu |
