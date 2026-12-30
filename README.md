@@ -118,13 +118,16 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
   your *Work* menu.
 - Sort by name, best match, size, date or type (**Ctrl+O** for the next one, **Ctrl+Shift+O** to flip it), and
   group results by day, week, month or year (**Ctrl+G** turns it on and off).
-- Show the results as a list or as tiles (**Ctrl+L**); drag the bottom-right corner or the right edge to make them wider or narrower.
+- Show the results as a list or as tiles (**Ctrl+P**); drag the bottom-right corner or the right edge to make them wider or narrower.
   As tiles, a long file name keeps its size on up to two lines and is cut in the middle, so you see its start and
   its end (`Desert_Outback_Grou…8K_AO.jpg`).
 - The results stay until you open one (**Enter** or a double-click) or press **Esc**: a click only selects a
   result, and clicking another window or the preview doesn't close them.
 - **Tab** on a folder, submenu or dynamic list searches inside it (a folder down to its last subfolder, results
   showing as they're found), and on a file opens the folder it's in; **Backspace** in an empty box goes back.
+- **Alt+Up** goes to the parent of the folder shown, **Alt+Down** back; **Ctrl+L** puts the folder's path in the
+  box, to see or edit where you are.
+- The **?** at the end of the search tools (or **Ctrl+H**) lists the keys that work where you are, beside the popup.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
 - Drag a file or folder from the results into another app; to add it to the launcher instead, hold it a moment
@@ -142,8 +145,8 @@ window of its own.
 
 - **3D models**: OBJ, FBX, glTF/GLB, STL, PLY and OFF. Turn, zoom and pan; show or hide objects and materials;
   give materials colors; look along an axis; show a grid with real-world distances; draw the wireframe.
-- **Text and code** with syntax highlighting (Luau too), find, word wrap and line numbers. The pencil makes a file
-  editable right in the preview.
+- **Text and code** with syntax highlighting (Luau too), find, word wrap and line numbers. The pencil (or **Ctrl+E**)
+  makes a file editable right in the preview; **Ctrl+E** again stops editing and gives the keys back to the popup.
 - **Markdown**, as source or rendered.
 - **Web pages** (`.html`), rendered or as source. Saved pages show with their files; nothing is loaded from the web.
 - **Images**, including TGA, DDS, WebP, HEIC and AVIF: zoom, pan, and view the R, G, B and alpha channels and the
@@ -212,17 +215,21 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **Ctrl+A** | Pick all the files and folders listed |
 | *Typing* | Search |
 | **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
+| **Alt+Up** / **Alt+Down** | Go to the parent folder / back |
+| **Ctrl+L** | Put the folder's path in the search box |
 | **Ctrl+Space** | Preview the selected file |
+| **Ctrl+E** | Edit the previewed text file; again to stop |
 | **Alt+C** | Copy the selected item's path |
 | **Ctrl+O** / **Ctrl+Shift+O** | Search results: the next sort / the other direction |
 | **Ctrl+G** | Search results: group by date, or not |
-| **Ctrl+L** | Search results: as a list or as tiles |
+| **Ctrl+P** | Search results: as a list or as tiles |
 | **Ctrl+Shift+N** | A new folder in the folder shown |
 | **Ctrl+N** | A new text file in the folder shown |
 | **Ctrl+Z** / **Ctrl+Y** | Undo / redo the last file operation (as in Explorer) |
 | **F2** | Edit the selected item; rename a file or folder (several: batch rename) |
 | **Alt+Enter** | Show the selected item's options next to the popup |
 | **Menu key** | Context menu |
+| **Ctrl+H** | List the keys that work where you are |
 | **Esc** | Go back, or close |
 
 In edit mode: **Ctrl+Z / Ctrl+Y** undo and redo, **Ctrl+A** picks every tile, **Delete** removes the picked
