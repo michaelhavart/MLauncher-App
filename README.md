@@ -124,9 +124,10 @@ Add whole drives or folders in Options › Launcher › *Indexed locations* to f
 - The results stay until you open one (**Enter** or a double-click) or press **Esc**: a click only selects a
   result, and clicking another window or the preview doesn't close them.
 - **Tab** on a folder, submenu or dynamic list searches inside it (a folder down to its last subfolder, results
-  showing as they're found), and on a file opens the folder it's in; **Backspace** in an empty box goes back.
-- **Alt+Up** goes to the parent of the folder shown, **Alt+Down** back; **Ctrl+L** puts the folder's path in the
-  box, to see or edit where you are.
+  showing as they're found), and on a file or an app opens the folder it's in (a shortcut asks: its target's folder
+  or its own); **Backspace** in an empty box goes back.
+- **Alt+Up** goes to the parent of the folder shown, **Alt+Down** back (or the arrows at the start of the search
+  tools); **Ctrl+L** puts the folder's path in the box, to see or edit where you are.
 - The **?** at the end of the search tools (or **Ctrl+H**) lists the keys that work where you are, beside the popup.
 - Paste files copied in Explorer, or type or paste a path (`D:\Projects\`), to jump straight there.
 - Installed apps show at the top when their name matches, and can be dragged into the launcher.
@@ -157,7 +158,9 @@ window of its own.
   and audio tracks, and see the file's details. Without mpv, the common formats play with Edge's engine, and a
   *Download mpv* button (also in Options › Previewer › Videos) installs it in a click (about 31 MB).
 - **PDF documents**, page by page, with text you can select and copy.
-- **Apps and shortcuts**: name, target, version and publisher.
+- **Apps and shortcuts**: what Explorer's Details show (version, publisher, copyright, language…), whether it's 64- or
+  32-bit, a Windows or a console app, made with .NET, asks to run as administrator, and who signed it. Store apps show
+  their package (version, install date and folder). The text can be selected and copied.
 
 <p align="center">
   <img src="docs/screenshots/preview-code.png" width="1000" alt="A C# file previewed with syntax highlighting and line numbers">
@@ -214,7 +217,7 @@ import your Listary favorites, or turn the Windows 10 Start menu's pinned apps i
 | **Shift+click** / **Shift+↑↓** | Pick a range of files and folders |
 | **Ctrl+A** | Pick all the files and folders listed |
 | *Typing* | Search |
-| **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file |
+| **Tab** | Search inside the selected folder, submenu or list, or open the folder of the selected file or app |
 | **Alt+Up** / **Alt+Down** | Go to the parent folder / back |
 | **Ctrl+L** | Put the folder's path in the search box |
 | **Ctrl+Space** | Preview the selected file |
