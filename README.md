@@ -140,6 +140,10 @@ Press **Ctrl+Space** on a file, while browsing or in search results, to preview 
 The arrow keys go through the next files, **F11** shows the preview full screen, and the pin keeps it open in a
 window of its own.
 
+The first button of the preview's header shows a **files panel**: the files of the current folder, or the launcher's
+results. Open folders, type a path or browse for one, and click a file to preview it. Right-click the button to put
+the panel on the other side (also in Options › Previewer).
+
 <p align="center">
   <img src="docs/screenshots/preview-3d.png" width="1000" alt="A 3D model previewed next to the search results: an outliner of its objects and a list of its materials">
 </p>
