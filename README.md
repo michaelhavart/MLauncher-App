@@ -144,6 +144,10 @@ The first button of the preview's header shows a **files panel**: the files of t
 results. Open folders, type a path or browse for one, and click a file to preview it. Right-click the button to put
 the panel on the other side (also in Options › Previewer).
 
+The **print** button prints the file as it's shown: text, Markdown, web pages, images, PDFs and the view of a 3D model.
+Its window shows the pages as they will print, with the paper, size, margins, pages and copies to choose. In a preview
+window of its own, **Ctrl+P** opens it.
+
 <p align="center">
   <img src="docs/screenshots/preview-3d.png" width="1000" alt="A 3D model previewed next to the search results: an outliner of its objects and a list of its materials">
 </p>
